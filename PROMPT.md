@@ -41,6 +41,10 @@ WHILE YOU WORK
 5. Kev approves commits to app repos and to kvlr-stack docs BEFORE they are made: show the change and
    the message, then ask once per batch. After a yes, commit and push together. The one exception is
    the worklog (step 7). Never deploy (Netlify, production servers) without an explicit go-ahead.
+MOVED FILES: every time you move or rename files or folders (on disk, between drives or machines, or in a
+repo commit), add a row to kvlr-stack/reference/path-moves.md in the same piece of work: date, old path,
+new path, link left?, what you checked ("deleted" as the new path if project data was removed). Skip temp
+and cache files. If a path you expect is missing, read that map first.
 6. When you ship a version: bump the version in the manifest (package.json / pyproject.toml), tag it
    (git tag -a vX.Y.Z -m "..." && git push --tags), and use the same string in your worklog entry.
 
